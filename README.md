@@ -1,4 +1,4 @@
-# 🤖 Machine Learning Projects & Datasets
+# Machine Learning Projects & Datasets
  
 A collection of my hands-on machine learning projects and the datasets behind them, from data cleaning and exploration to model training and evaluation.
  
@@ -7,7 +7,7 @@ A collection of my hands-on machine learning projects and the datasets behind th
 ---
  
  
-## 🚀 Getting Started
+## Getting Started
  
 1. **Clone the repository**
    ```bash
@@ -34,7 +34,7 @@ A collection of my hands-on machine learning projects and the datasets behind th
  
 ---
  
-## 🧭 Typical Project Workflow
+## Typical Project Workflow
  
 1. Define the problem and the success metric
 2. Load and explore the data (EDA)
@@ -57,6 +57,5 @@ This is a personal learning repo, but suggestions are welcome. If you spot a bug
 Code is released under the [MIT License](./LICENSE). Datasets keep their original licenses, so please check each dataset's source before reuse.
  
 ---
-- **Email:** your.email@example.com
  
 ⭐ If you find this repo useful, consider giving it a star!
